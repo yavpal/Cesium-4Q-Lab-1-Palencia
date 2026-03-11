@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grocery</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="Yeshua Palencia">
+</head>
+<body>
+
+<form name="checkout-form" action="checkout.html" onsubmit="return validateForm()">
+
+<label for="customer">Name:</label>
+<input type="text" name="customer" id="customer" required>
+<br><br>
+
+<label>Items:</label>
+<p>Olive Oil - 50</p>
+<p>Chicken - 100</p>
+<br>
+
+<label for="orderItem">What will you order? ( make sure your spelling and punctuations are correct! )</label>
+<input type="text" name="orderItem" id="orderItem">
+<br><br>
+
+<label for="purchaseItem">How many?</label>
+<input type="number" name="purchaseItem" id="purchaseItem" min="1" max="2">
+<br><br>
+
+<label for="payment">Payment:</label>
+<input type="number" name="payment" id="payment">
+<br><br>
+
+<button type="submit">Checkout</button>
+</form>
+
+<script src="index.js"></script>
+</body>
+</html>
